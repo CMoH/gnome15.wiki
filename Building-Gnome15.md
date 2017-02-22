@@ -8,7 +8,7 @@ autoreconf --install
 
 If you get errors on missing packages, follow these steps:
 
-`apt-get install python-gtk2-dev python-virtkey python-pyinotify python-usb python-rsvg python-xlib`
+`sudo apt-get install python-gtk2-dev python-virtkey python-pyinotify python-usb python-rsvg python-xlib python-gconf python-xdg python-lxml python-pil python-keyring`
 
 then
 
