@@ -3,7 +3,7 @@
 ```
 sudo apt-get install autoconf libtool
 autoreconf --install
-/configure
+./configure
 ```
 
 If you get errors on missing packages, follow these steps:
